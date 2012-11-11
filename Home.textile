@@ -4,7 +4,7 @@ Currently, the presence of GPU-specific code means that it only works on the "Ra
 
 h2. Getting started for experts
 
-If you are an embedded Linux expert, the only getting-started instructions you will need are:
+If you are an embedded Linux expert, the only getting-started instructions you will need for ahrs-visualizer are:
 
 * Get "minimu9-ahrs":https://github.com/DavidEGrayson/minimu9-ahrs working.
 * Install the latest "ahrs-visualizer Debian package":http://www.davidegrayson.com/minimu9-ahrs/debian/ or compile ahrs-visualizer from source.
