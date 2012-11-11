@@ -33,7 +33,7 @@ To pipe direction cosine matrix (DCM) data from minimu9-ahrs to ahrs-visualizer,
 
 The visualizer runs fine from the console; you do not need to run X.
 
-h3. Understanding the visualization
+h2. Understanding the visualization
 
 * The 3D model is a Pololu MinIMU-9 v2.
 * The X axis is drawn as a red line.
