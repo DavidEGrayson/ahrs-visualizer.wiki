@@ -1,6 +1,6 @@
 *ahrs-visualizer* reads orientation data on its standard input and uses that to display a 3D representation of the orientation.  A Debian package is available for easy installation and the "ahrs-visualizer source code":https://github.com/DavidEGrayson/ahrs-visualizer is on github.
 
-To see what the visualization looks like, check out this video showing the "MinIMU-9 v2 with a Raspberry Pi ":https://www.youtube.com/watch?v=8daR-wtQIx0.
+To see what the visualization looks like, check out this video showing the "MinIMU-9 v2 with a Raspberry Pi":https://www.youtube.com/watch?v=8daR-wtQIx0.
 
 Currently, the presence of GPU-specific code means that it only works on the "Raspberry Pi":http://www.raspberrypi.org/ but it can probably be ported to other boards.  It uses OpenGL ES 2.0.
 
