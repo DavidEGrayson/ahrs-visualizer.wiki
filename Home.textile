@@ -22,8 +22,8 @@ h3. Install ahrs-visualizer
 
 If you are using Debian or some other distribution that allows you to install @.deb@ package files, I recommend installing ahrs-visualizer using the Debian package.  You can find the latest Debian package at "http://www.davidegrayson.com/minimu9-ahrs/debian/":http://www.davidegrayson.com/minimu9-ahrs/debian/ .  Copy the URL of the latest @ahrs-visualizer_*.deb@ file, use the @wget@ utility to fetch it from the web onto your Raspberry Pi, and then use @dpkg -i@ to install it.  For example, you could run the following commands to install  a hypothetical version _VERSION_:
 
-<pre><code>wget http://www.davidegrayson.com/minimu9-ahrs/debian/ahrs-visualizer_VERSION_armel.deb
-dpkg -i ahrs-visualizer_VERSION_armel.deb</code></pre>
+<pre><code>wget http://www.davidegrayson.com/minimu9-ahrs/debian/ahrs-visualizer_VERSION_armhf.deb
+dpkg -i ahrs-visualizer_VERSION_armhf.deb</code></pre>
 
 Alternatively, you can install the program from source.  Please see @README.textile@ in the source code repository for help.
 
