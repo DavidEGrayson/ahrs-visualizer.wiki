@@ -47,7 +47,7 @@ The visualizer runs fine from the console; you do not need to run X.
 
 ## More information
 
-For more information, see the project's README file and its man page.
+For more information, see the project's README file and its man page (run `man ahrs-visualizer`).
 
 ## Error about opening a vchiq instance
 
